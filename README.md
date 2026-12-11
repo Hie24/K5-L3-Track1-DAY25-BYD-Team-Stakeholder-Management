@@ -1,5 +1,20 @@
 # Day 25 · Team & Stakeholder Management
 
+## Bài làm nhóm BYD · K5 StudyMate
+
+**Thành viên:** Nguyễn Đức Hiếu (`2A202603772`, trưởng nhóm) và Vũ Đức Minh (`2A202603673`). Dự án ở giai đoạn ý tưởng: trợ lý AI tra cứu yêu cầu lab Day 25, trả lời kèm nguồn và chuyển câu hỏi thiếu căn cứ cho TA.
+
+| Sản phẩm | Bản chỉnh sửa | Bản PDF |
+| --- | --- | --- |
+| 1. Stakeholder | [Báo cáo](report/team/01-stakeholder.md) | [Một trang](report/team/01-stakeholder.pdf) |
+| 2. Pitch + RACI | [Báo cáo](report/team/02-pitch-raci.md) | [Bản in](report/team/02-pitch-raci.pdf) |
+| 3. Thiết kế AI team | [Báo cáo](report/team/03-ai-team.md) | [Một trang](report/team/03-ai-team.pdf) |
+| 4. Team Health & Growth | [Báo cáo](report/team/04-team-health-growth.md) | [Một trang](report/team/04-team-health-growth.pdf) |
+
+[Thông tin và phân công nhóm](TEAM.md) · [Yêu cầu, phạm vi và giả định dự án](report/working/00-project-brief.md) · [Đối chiếu rubric và việc trước khi nộp](report/REVIEW.md).
+
+Nội dung do AI hỗ trợ soạn theo yêu cầu nhóm trưởng. Điểm Team Health 4-5-5-4 của cả hai người do nhóm trưởng xác nhận; thái độ stakeholder bên ngoài, tiêu chí pilot và nguồn lực là đề xuất cần kiểm chứng. Chưa có kết quả chạy ứng dụng hoặc pilot. Phần đề bài gốc giữ ở dưới để đối chiếu.
+
 **Lab K5 về quản lý stakeholder và tổ chức đội ngũ AI.** Nhóm sử dụng dự án của mình để xác định ai quyết định, ai dùng sản phẩm, ai chịu trách nhiệm khi AI gặp sự cố và team cần bổ sung vai trò nào.
 
 > Nhóm commit **mọi file hoặc ảnh sản phẩm vào repo trên GitHub**, sau đó **mỗi cá nhân nộp link repo trên LMS**. Buổi này không yêu cầu trình bày. Quy cách từng bài có trong bảng bên dưới.
@@ -19,11 +34,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | BYD (theo tên repo hiện tại) |
+| Dự án và việc AI hỗ trợ | K5 StudyMate: tra cứu tài liệu Day 25 và hướng dẫn yêu cầu lab kèm nguồn |
+| Người dùng trực tiếp và người có quyền quyết định | Học viên pilot; người quản lý chương trình có thẩm quyền (cần xác nhận danh tính và quyền duyệt) |
+| Giai đoạn hiện tại | Ý tưởng, chuẩn bị MVP; chưa chạy thử |
+| Vấn đề cần xử lý tiếp | Xin phép dùng nguồn, kiểm chứng nhu cầu và đề nghị pilot có kiểm soát |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
